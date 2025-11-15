@@ -1,0 +1,69 @@
+Context
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+build/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# AWS specific
+.aws/
+aws-exports.js
+amplify/
+.amplifyrc
+
+# CDK
+cdk.out/
+*.d.ts
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# CloudFormation
+packaged-template.yaml
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# ESLint cache
+.eslintcache
+
+
+Copy
+The AWS-specific additions include Amplify files, CDK outputs, Terraform state files, and CloudFormation templates that contain sensitive deployment information.
+
+
+
+@Pin Context
+Active file
+
+Rules
+
+Claude Sonnet 4
+
+Claude Sonnet 4
+
